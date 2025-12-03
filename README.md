@@ -15,13 +15,7 @@ Ambiente Docker otimizado para desenvolvimento Laravel com PHP 8.2, Nginx, MySQL
 
 ```bash
 # 1. Clone o repositório
-git clone <seu-repositorio>
-cd Docker-Laravel
-
-# 2. Instalar Laravel (se necessário)
-docker run --rm -v $(pwd):/app composer create-project laravel/laravel temp
-mv temp/* temp/.[!.]* . 2>/dev/null || cp -r temp/* .
-rm -rf temp
+git clone 
 
 # 3. Configurar ambiente
 cp .env.example .env
