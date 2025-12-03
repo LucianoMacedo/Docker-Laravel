@@ -10,4 +10,12 @@ node_modules
 nginx/
 php/
 env.example
+*.md
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+bootstrap/cache/*
+tests/
+temp/
 
