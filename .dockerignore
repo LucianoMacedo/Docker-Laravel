@@ -1,0 +1,13 @@
+.git
+.gitignore
+.env
+docker-compose.yml
+Dockerfile
+.dockerignore
+README.md
+vendor
+node_modules
+nginx/
+php/
+env.example
+
